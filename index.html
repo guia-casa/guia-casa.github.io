@@ -549,6 +549,21 @@ ol.steps .n {
   .book-mode .tap-hint { display: none; }
 }
 
+.book-mode body { gap: 0; }
+/* Barra de navegação presa ao cartão, como rodapé da própria página */
+.book-mode .leaf { border-radius: 6px 20px 0 0; }
+.book-mode .leaf-foot { display: none; }
+.book-mode .leaf-body { padding-bottom: 14px; }
+.book-mode .controls {
+  position: relative;
+  z-index: 300;
+  border-radius: 0 0 20px 6px;
+  padding: 8px 10px;
+  border-top: 1px solid var(--line);
+  box-shadow: 0 20px 36px -14px rgba(20, 38, 63, 0.5), inset 7px 0 10px -8px rgba(20, 38, 63, 0.45);
+}
+.book-mode .nav { flex-basis: 46px; width: 46px; height: 46px; font-size: 28px; }
+
 @media (prefers-reduced-motion: reduce) {
   .book-mode .leaf, .book-mode .leaf.is-flipped { transition: none; }
   .dot::before { transition: none; }
@@ -594,7 +609,7 @@ ol.steps .n {
         <li><span class="n" aria-hidden="true">1</span><span>No Waze ou Google Maps, pesquise <strong>Condomínio Boa Vida Country</strong> e escolha o de <strong>Chã Grande</strong> (foto 1).</span></li>
       </ol>
       <div class="go-row">
-        <a class="go-btn" href="https://waze.com/ul?q=Condom%C3%ADnio%20Boa%20Vida%20Country%20Ch%C3%A3%20Grande&amp;navigate=yes" target="_blank" rel="noopener">Abrir no Waze</a>
+        <a class="go-btn" href="https://waze.com/ul/h7nwc2vxcm" target="_blank" rel="noopener">Abrir no Waze</a>
         <button type="button" class="go-btn go-btn--ghost js-only" data-copy="Condomínio Boa Vida Country">Copiar nome</button>
       </div>
       <div class="photos">
